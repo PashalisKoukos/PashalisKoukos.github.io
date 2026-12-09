@@ -1,3 +1,4 @@
+
 export const profile = {
     name: "Paschalis Koukos",
     github: "https://github.com/PashalisKoukos",
@@ -5,186 +6,368 @@ export const profile = {
     email: "pashaliskouk4@gmail.com",
 };
 
-// Κοινά (ίδια και στις 2 γλώσσες): τεχνολογίες και links
+// Shared project metadata
 export const projectsMeta = {
-    foodie: {
-        tech: ["Java", "Spring Boot", "PostgreSQL", "REST APIs"],
-        github: "https://github.com/PashalisKoukos/Foodie-app",
-    },
     airtraffic: {
-        tech: ["Python", "UDP", "HMAC-SHA-256", "SQLite", "Flask"],
+        tech: [
+            "Python",
+            "UDP",
+            "HMAC-SHA-256",
+            "Socket Programming",
+            "SQLite",
+            "Flask",
+        ],
         github: "https://github.com/PashalisKoukos/AirTrafficSim",
     },
+
+    bidit: {
+        tech: [
+            "Python",
+            "TCP Sockets",
+            "Client-Server Architecture",
+            "Multithreading",
+            "Flask",
+        ],
+        github: "https://github.com/PashalisKoukos/BidIT",
+    },
+
+    foodie: {
+        tech: [
+            "Java",
+            "Spring Boot",
+            "PostgreSQL",
+            "REST APIs",
+            "Docker",
+        ],
+        github: "https://github.com/PashalisKoukos/Foodie-app",
+    },
+
+    // Additional academic project
     coach: {
-        tech: ["Java", "OOP","GUI Swing"],
+        tech: [
+            "Java",
+            "Object-Oriented Programming",
+            "Swing GUI",
+        ],
         github: "https://github.com/PashalisKoukos/CoachManager",
     },
 };
 
+// Technical skills
 export const skillGroups = {
-    security: ["Cybersecurity", "Networking", "Wireshark", "Packet Tracer", "Linux", "Socket Programming"],
-    development: ["Java", "Python", "C", "Spring Framework", "Full-Stack Development", "Relational Databases"],
-    foundations: ["Algorithms", "Distributed Systems", "Data Analytics"],
+    security: [
+        "Cybersecurity",
+        "Computer Networks",
+        "Network Security",
+        "Socket Programming",
+        "Wireshark",
+        "Linux",
+        "Cisco Packet Tracer",
+    ],
+
+    development: [
+        "Java",
+        "Python",
+        "C",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Spring Boot",
+        "REST APIs",
+        "PostgreSQL",
+        "SQLite",
+    ],
+
+    foundations: [
+        "Object-Oriented Programming",
+        "Algorithms",
+        "Data Structures",
+        "Distributed Systems",
+        "Operating Systems",
+        "Client-Server Architecture",
+    ],
 };
 
 export const content = {
     en: {
-        nav: { projects: "Projects", about: "About", education: "Education", contact: "Contact" },
+        nav: {
+            projects: "Projects",
+            about: "About",
+            education: "Education",
+            contact: "Contact",
+        },
+
         hero: {
             greeting: "Hi, I'm",
             title: "Informatics & Telematics Student · 3rd Year",
             tagline:
-                "Third-year student at Harokopio University of Athens. I work on backend and networked applications, and I'm focusing my studies on cybersecurity.",
-            cta: "View projects",
+                "Third-year Informatics and Telematics student at Harokopio University of Athens, with a strong interest in backend development, computer networks, and cybersecurity. I enjoy building backend applications and networked systems while exploring how software and communication protocols work together.",
+            cta: "Explore Projects",
             cv: "Download CV",
-            roles: ["Backend & full-stack development", "Networks & distributed systems", "Cybersecurity & privacy"],
+            roles: [
+                "Backend Development",
+                "Computer Networks & Distributed Systems",
+                "Cybersecurity & Network Security",
+            ],
         },
+
         projects: {
             title: "Selected Projects",
-            code: "Code",
-            more: "More on GitHub →",
+            code: "View Source Code",
+            more: "Explore more on GitHub →",
+
             items: [
+                {
+                    id: "airtraffic",
+                    title: "AirTrafficSim: Secure Air Traffic Simulation",
+                    description:
+                        "A Python-based air traffic simulation system built around UDP communication between simulated aircraft and a central server. It implements HMAC-SHA-256 message authentication, packet sequence validation, and checks for malformed or outdated messages. The system also includes aircraft conflict detection, SQLite data storage, and a Flask dashboard for monitoring activity.",
+                },
+
+                {
+                    id: "bidit",
+                    title: "BidIT: Client-Server Auction Platform",
+                    description:
+                        "A Python-based auction application built using a custom TCP application protocol and socket programming. It features a multithreaded server, synchronized auction state, and a command-line client. A Flask web application provides an additional interface by communicating with the backend through TCP socket connections.",
+                },
+
                 {
                     id: "foodie",
                     title: "Foodie: Street Food Ordering Platform",
                     description:
-                        "A distributed web application for street food ordering and delivery, featuring secure REST APIs, third-party service integration and fault-tolerant design.",
-                },
-                {
-                    id: "airtraffic",
-                    title: "AirTrafficSim: Air Traffic Simulation",
-                    description:
-                        "A real-time air traffic simulation system using a custom UDP protocol with HMAC-SHA-256 message authentication, packet sequencing, SQLite storage and an interactive Flask dashboard.",
-                },
-                {
-                    id: "coach",
-                    title: "CoachManager: Java Application",
-                    description:
-                        "A Java application developed for the Object-Oriented Programming II course at Harokopio University, applying object-oriented design principles.",
+                        "A web-based food ordering and delivery application developed with Java and Spring Boot. It uses REST APIs for communication between application components and PostgreSQL for data persistence. The project also incorporates Docker-based configuration and demonstrates practical experience in backend development and database integration.",
                 },
             ],
         },
+
         about: {
-            title: "About me",
+            title: "About Me",
+
             paragraphs: [
-                "I'm a third-year student in Informatics and Telematics at Harokopio University of Athens, originally from Kavala. I've completed the core curriculum, which covers programming, algorithms, databases, computer networks, operating systems and distributed systems, and I'm now in the elective part of the program, where I'm focusing on cybersecurity.",
-                "Alongside my courses I build projects: Java web applications with Spring Boot and PostgreSQL, and Python network applications over custom TCP and UDP protocols, including message authentication with HMAC. I like understanding how a system works end to end, from the application logic down to the network.",
-                "Within cybersecurity, two areas interest me the most. The first is security at the national and international level: cyber defense, defense-related technologies such as radar systems, and the work of organizations like ENISA. The second is privacy and data integrity, especially how personal data can be better protected in the age of AI, which I'd like to explore through research. I'm also keeping an open mind about other areas of computer science.",
+                "I am a third-year undergraduate student in Informatics and Telematics at Harokopio University of Athens. My academic background covers core areas of computer science, including programming, algorithms, data structures, databases, computer networks, and operating systems. I am particularly interested in backend development and cybersecurity, while continuing to strengthen my understanding of software engineering and computer systems.",
+
+                "Alongside my university studies, I develop personal and academic projects focused on backend applications and network programming. I have worked with Java, Spring Boot, Python, relational databases, and client-server communication using TCP and UDP sockets. Through projects such as AirTrafficSim and BidIT, I have explored network communication, custom application protocols, message authentication, concurrency, and server-side application design. I am interested in understanding how software systems operate as a whole, from application-level logic to the underlying network protocols.",
+
+                "My main areas of interest within cybersecurity are network security, cyber defense, and data privacy. I am particularly interested in the security of critical infrastructure, defense-related technologies, and the role of organizations such as ENISA in strengthening cybersecurity across Europe. I am also interested in data integrity and the protection of personal information, especially in the context of emerging artificial intelligence technologies. I aim to develop these interests further through practical projects, academic exploration, and continuous learning.",
             ],
-            skillsTitle: "Skills",
+
+            skillsTitle: "Technical Skills",
+
             groups: {
-                security: "Security & Networking",
-                development: "Development",
-                foundations: "Foundations",
+                security: "Cybersecurity & Networking",
+                development: "Software Development",
+                foundations: "Computer Science Foundations",
             },
+
             languagesTitle: "Languages",
+
             languages: [
-                { name: "Greek", level: "Native" },
-                { name: "English", level: "Full professional" },
-                { name: "German", level: "Professional working" },
+                {
+                    name: "Greek",
+                    level: "Native",
+                },
+                {
+                    name: "English",
+                    level: "C1/C2",
+                },
+                {
+                    name: "German",
+                    level: "B1/B2/B3",
+                },
             ],
         },
+
         education: {
             title: "Education",
-            degree: "BSc in Informatics and Telematics",
+            degree: "Undergraduate Studies in Informatics and Telematics",
             school: "Harokopio University of Athens",
-            status: "3rd year",
-            note: "Core curriculum completed. Currently in the elective part of the program, focusing on cybersecurity.",
-            coursesTitle: "Relevant coursework",
+            status: "3rd Year · 5th Semester",
+
+            note:
+                "Currently pursuing undergraduate studies in Informatics and Telematics, having successfully completed the first four semesters and earned 125 ECTS credits. My academic background covers fundamental areas of computer science, with an increasing focus on software engineering, computer networks, distributed systems, and cybersecurity.",
+
+            coursesTitle: "Relevant Coursework",
+
             courses: [
+                "Programming I & II",
+                "Object-Oriented Programming I & II",
+                "Data Structures",
+                "Algorithms and Complexity",
+                "Computational Mathematics",
+                "Discrete Mathematics",
+                "Probability and Statistics",
+                "Numerical Analysis",
+                "Computer Architecture",
+                "Logic Design",
+                "Operating Systems",
                 "Computer Networks",
+                "Database Systems",
+                "Systems Analysis and Software Technology",
+                "Web Application Technologies",
+                "Signals and Systems",
+                "Digital Technology and Telematics Applications",
+            ],
+
+            currentCoursesTitle: "Current Coursework · 5th Semester",
+
+            currentCourses: [
+                "Internet Technologies",
+                "Economics of Digital Technology",
                 "Advanced Topics in Operating Systems",
-                "Object-Oriented Programming II",
-                "Algorithms",
                 "Distributed Systems",
-                "Databases",
+                "Artificial Intelligence",
+                "Systems Security",
             ],
         },
+
         contact: {
-            title: "Get in touch",
-            text: "If you'd like to talk about a project, an idea, or anything related to technology and security, feel free to reach out.",
-            email: "Email me",
+            title: "Get in Touch",
+            text:
+                "I am open to professional opportunities, collaborations, and technical discussions related to backend development, computer networks, and cybersecurity. Feel free to get in touch.",
+            email: "Contact Me",
         },
-        footer: "Built with React & Vite",
+
+        footer: "Designed & Developed with React and Vite",
     },
 
     el: {
-        nav: { projects: "Projects", about: "Σχετικά", education: "Εκπαίδευση", contact: "Επικοινωνία" },
+        nav: {
+            projects: "Projects",
+            about: "Σχετικά",
+            education: "Εκπαίδευση",
+            contact: "Επικοινωνία",
+        },
+
         hero: {
             greeting: "Γεια, είμαι ο",
             title: "Φοιτητής Πληροφορικής και Τηλεματικής · 3ο έτος",
             tagline:
-                "Φοιτητής τρίτου έτους στο Χαροκόπειο Πανεπιστήμιο. Δουλεύω σε backend και δικτυακές εφαρμογές και κατευθύνω τις σπουδές μου προς την κυβερνοασφάλεια.",
-            cta: "Δες τα projects",
-            cv: "Κατέβασε το CV",
-            roles: ["Backend & full-stack ανάπτυξη", "Δίκτυα & κατανεμημένα συστήματα", "Κυβερνοασφάλεια & ιδιωτικότητα"],
+                "Φοιτητής τρίτου έτους στο Τμήμα Πληροφορικής και Τηλεματικής του Χαροκοπείου Πανεπιστημίου Αθηνών, με ενδιαφέρον για την ανάπτυξη backend εφαρμογών, τα δίκτυα υπολογιστών και την κυβερνοασφάλεια. Ασχολούμαι με την ανάπτυξη εφαρμογών και δικτυακών συστημάτων, εξερευνώντας τη συνεργασία μεταξύ λογισμικού και πρωτοκόλλων επικοινωνίας.",
+            cta: "Εξερεύνησε τα Projects",
+            cv: "Λήψη Βιογραφικού",
+            roles: [
+                "Ανάπτυξη Backend Εφαρμογών",
+                "Δίκτυα Υπολογιστών & Κατανεμημένα Συστήματα",
+                "Κυβερνοασφάλεια & Ασφάλεια Δικτύων",
+            ],
         },
+
         projects: {
             title: "Επιλεγμένα Projects",
-            code: "Κώδικας",
+            code: "Προβολή Κώδικα",
             more: "Περισσότερα στο GitHub →",
+
             items: [
+                {
+                    id: "airtraffic",
+                    title: "AirTrafficSim: Ασφαλές Σύστημα Προσομοίωσης Εναέριας Κυκλοφορίας",
+                    description:
+                        "Σύστημα προσομοίωσης εναέριας κυκλοφορίας, αναπτυγμένο σε Python, με επικοινωνία UDP μεταξύ προσομοιωμένων αεροσκαφών και κεντρικού server. Περιλαμβάνει αυθεντικοποίηση μηνυμάτων μέσω HMAC-SHA-256, έλεγχο ακολουθίας πακέτων και επαλήθευση μηνυμάτων για τον εντοπισμό μη έγκυρων ή παρωχημένων δεδομένων. Επιπλέον, υλοποιεί εντοπισμό πιθανών συγκρούσεων, αποθήκευση δεδομένων σε SQLite και dashboard παρακολούθησης μέσω Flask.",
+                },
+
+                {
+                    id: "bidit",
+                    title: "BidIT: Πλατφόρμα Δημοπρασιών Client-Server",
+                    description:
+                        "Εφαρμογή δημοπρασιών αναπτυγμένη σε Python, με αρχιτεκτονική client-server και custom πρωτόκολλο επικοινωνίας μέσω TCP sockets. Περιλαμβάνει multithreaded server, συγχρονισμό της κατάστασης των δημοπρασιών και client γραμμής εντολών. Παράλληλα, παρέχει web περιβάλλον μέσω Flask, το οποίο επικοινωνεί με το backend μέσω TCP socket συνδέσεων.",
+                },
+
                 {
                     id: "foodie",
                     title: "Foodie: Πλατφόρμα Παραγγελιών Street Food",
                     description:
-                        "Κατανεμημένη web εφαρμογή για παραγγελίες και delivery street food, με ασφαλή REST APIs, ενσωμάτωση υπηρεσιών τρίτων και ανθεκτικότητα σε σφάλματα.",
-                },
-                {
-                    id: "airtraffic",
-                    title: "AirTrafficSim: Προσομοίωση Εναέριας Κυκλοφορίας",
-                    description:
-                        "Σύστημα προσομοίωσης εναέριας κυκλοφορίας σε πραγματικό χρόνο, με δικό μου UDP πρωτόκολλο, HMAC-SHA-256 αυθεντικοποίηση μηνυμάτων, αρίθμηση πακέτων, SQLite και διαδραστικό Flask dashboard.",
-                },
-                {
-                    id: "coach",
-                    title: "CoachManager: Εφαρμογή σε Java",
-                    description:
-                        "Εφαρμογή σε Java που αναπτύχθηκε στο μάθημα Αντικειμενοστρεφής Προγραμματισμός ΙΙ του Χαροκοπείου Πανεπιστημίου, με εφαρμογή αρχών αντικειμενοστρεφούς σχεδίασης.",
+                        "Web εφαρμογή παραγγελιών και διανομής φαγητού, αναπτυγμένη με Java και Spring Boot. Χρησιμοποιεί REST APIs για την επικοινωνία μεταξύ των επιμέρους λειτουργιών και PostgreSQL για την αποθήκευση δεδομένων. Το project περιλαμβάνει επίσης ρυθμίσεις Docker και αναδεικνύει πρακτική ενασχόληση με το backend development και τη διασύνδεση βάσεων δεδομένων.",
                 },
             ],
         },
+
         about: {
-            title: "Σχετικά με εμένα",
+            title: "Σχετικά με Εμένα",
+
             paragraphs: [
-                "Είμαι φοιτητής τρίτου έτους Πληροφορικής και Τηλεματικής στο Χαροκόπειο Πανεπιστήμιο, με καταγωγή από την Καβάλα. Έχω ολοκληρώσει τον βασικό κορμό σπουδών, που καλύπτει προγραμματισμό, αλγορίθμους, βάσεις δεδομένων, δίκτυα υπολογιστών, λειτουργικά συστήματα και κατανεμημένα συστήματα, και βρίσκομαι πλέον στο έτος επιλογής, όπου εστιάζω στην κυβερνοασφάλεια.",
-                "Παράλληλα με τα μαθήματα φτιάχνω projects: web εφαρμογές σε Java με Spring Boot και PostgreSQL, και δικτυακές εφαρμογές σε Python πάνω σε δικά μου πρωτόκολλα TCP και UDP, με αυθεντικοποίηση μηνυμάτων μέσω HMAC. Μου αρέσει να καταλαβαίνω πώς λειτουργεί ένα σύστημα από άκρη σε άκρη, από τη λογική της εφαρμογής μέχρι το δίκτυο.",
-                "Μέσα στην κυβερνοασφάλεια, δύο τομείς με ενδιαφέρουν περισσότερο. Ο πρώτος είναι η ασφάλεια σε επίπεδο κρατών και διεθνών οργανισμών: κυβερνοάμυνα, αμυντικές τεχνολογίες όπως τα συστήματα radar, και το έργο οργανισμών όπως ο ENISA. Ο δεύτερος είναι η ιδιωτικότητα και η ακεραιότητα των δεδομένων, ειδικά το πώς μπορούν να προστατευτούν καλύτερα τα προσωπικά δεδομένα στην εποχή του AI, κάτι που θα ήθελα να εξερευνήσω μέσα από έρευνα. Παράλληλα, κρατάω ανοιχτό το μυαλό μου και για άλλους τομείς της πληροφορικής.",
+                "Είμαι προπτυχιακός φοιτητής τρίτου έτους στο Τμήμα Πληροφορικής και Τηλεματικής του Χαροκοπείου Πανεπιστημίου Αθηνών. Το ακαδημαϊκό μου υπόβαθρο καλύπτει βασικούς τομείς της επιστήμης των υπολογιστών, όπως προγραμματισμό, αλγορίθμους, δομές δεδομένων, βάσεις δεδομένων, δίκτυα υπολογιστών και λειτουργικά συστήματα. Με ενδιαφέρουν ιδιαίτερα η ανάπτυξη backend εφαρμογών και η κυβερνοασφάλεια, ενώ παράλληλα συνεχίζω να ενισχύω τις γνώσεις μου στη μηχανική λογισμικού και στα υπολογιστικά συστήματα.",
+
+                "Παράλληλα με τις σπουδές μου, αναπτύσσω προσωπικά και ακαδημαϊκά projects που εστιάζουν σε backend εφαρμογές και στον δικτυακό προγραμματισμό. Έχω ασχοληθεί με Java, Spring Boot, Python, σχεσιακές βάσεις δεδομένων και επικοινωνία client-server μέσω TCP και UDP sockets. Μέσα από projects όπως τα AirTrafficSim και BidIT, έχω εξερευνήσει τη δικτυακή επικοινωνία, custom πρωτόκολλα εφαρμογών, την αυθεντικοποίηση μηνυμάτων, την ταυτόχρονη εκτέλεση εργασιών και τον σχεδιασμό server-side εφαρμογών. Με ενδιαφέρει η κατανόηση της συνολικής λειτουργίας ενός συστήματος, από τη λογική της εφαρμογής έως τα υποκείμενα δικτυακά πρωτόκολλα.",
+
+                "Τα κύρια ενδιαφέροντά μου στον χώρο της κυβερνοασφάλειας επικεντρώνονται στην ασφάλεια δικτύων, την κυβερνοάμυνα και την προστασία της ιδιωτικότητας. Με ενδιαφέρει ιδιαίτερα η ασφάλεια κρίσιμων υποδομών, οι τεχνολογίες που σχετίζονται με την άμυνα και ο ρόλος οργανισμών όπως ο ENISA στην ενίσχυση της κυβερνοασφάλειας σε ευρωπαϊκό επίπεδο. Παράλληλα, με απασχολούν η ακεραιότητα των δεδομένων και η προστασία των προσωπικών πληροφοριών, ιδιαίτερα στο πλαίσιο της εξέλιξης της τεχνητής νοημοσύνης. Στόχος μου είναι να εξελίξω περαιτέρω αυτά τα ενδιαφέροντα μέσα από πρακτικά projects, ακαδημαϊκή ενασχόληση και συνεχή μάθηση.",
             ],
-            skillsTitle: "Δεξιότητες",
+
+            skillsTitle: "Τεχνικές Δεξιότητες",
+
             groups: {
-                security: "Ασφάλεια & Δίκτυα",
-                development: "Ανάπτυξη",
-                foundations: "Βάσεις",
+                security: "Κυβερνοασφάλεια & Δίκτυα",
+                development: "Ανάπτυξη Λογισμικού",
+                foundations: "Θεμελιώδεις Γνώσεις Πληροφορικής",
             },
+
             languagesTitle: "Γλώσσες",
+
             languages: [
-                { name: "Ελληνικά", level: "Μητρική" },
-                { name: "Αγγλικά", level: "Full professional" },
-                { name: "Γερμανικά", level: "Professional working" },
+                {
+                    name: "Ελληνικά",
+                    level: "Μητρική",
+                },
+                {
+                    name: "Αγγλικά",
+                    level: "C1/C2",
+                },
+                {
+                    name: "Γερμανικά",
+                    level: "B1/B2",
+                },
             ],
         },
+
         education: {
             title: "Εκπαίδευση",
-            degree: "Πτυχίο Πληροφορικής και Τηλεματικής",
+            degree: "Προπτυχιακές Σπουδές στην Πληροφορική και Τηλεματική",
             school: "Χαροκόπειο Πανεπιστήμιο Αθηνών",
-            status: "3ο έτος",
-            note: "Έχει ολοκληρωθεί ο βασικός κορμός. Βρίσκομαι στο έτος επιλογής, με εστίαση στην κυβερνοασφάλεια.",
-            coursesTitle: "Σχετικά μαθήματα",
+            status: "3ο Έτος · 5ο Εξάμηνο",
+
+            note:
+                "Φοιτώ στο Τμήμα Πληροφορικής και Τηλεματικής, έχοντας ολοκληρώσει επιτυχώς τα πρώτα τέσσερα εξάμηνα σπουδών και συγκεντρώσει 125 πιστωτικές μονάδες ECTS. Το ακαδημαϊκό μου υπόβαθρο καλύπτει βασικούς τομείς της επιστήμης των υπολογιστών, με αυξανόμενη εστίαση στη μηχανική λογισμικού, τα δίκτυα υπολογιστών, τα κατανεμημένα συστήματα και την κυβερνοασφάλεια.",
+
+            coursesTitle: "Σχετικά Ακαδημαϊκά Μαθήματα",
+
             courses: [
+                "Προγραμματισμός Ι & ΙΙ",
+                "Αντικειμενοστρεφής Προγραμματισμός Ι & ΙΙ",
+                "Δομές Δεδομένων",
+                "Αλγόριθμοι και Πολυπλοκότητα",
+                "Υπολογιστικά Μαθηματικά",
+                "Διακριτά Μαθηματικά",
+                "Πιθανότητες και Στατιστική",
+                "Αριθμητική Ανάλυση",
+                "Αρχιτεκτονική Υπολογιστών",
+                "Λογική Σχεδίαση",
+                "Λειτουργικά Συστήματα",
                 "Δίκτυα Υπολογιστών",
-                "Προχωρημένα Θέματα Λειτουργικών Συστημάτων",
-                "Αντικειμενοστρεφής Προγραμματισμός ΙΙ",
-                "Αλγόριθμοι",
-                "Κατανεμημένα Συστήματα",
                 "Βάσεις Δεδομένων",
+                "Ανάλυση Συστημάτων και Τεχνολογία Λογισμικού",
+                "Τεχνολογίες Εφαρμογών Ιστού",
+                "Σήματα και Συστήματα",
+                "Ψηφιακή Τεχνολογία και Εφαρμογές Τηλεματικής",
+            ],
+
+            currentCoursesTitle: "Τρέχοντα Μαθήματα · 5ο Εξάμηνο",
+
+            currentCourses: [
+                "Τεχνολογίες Διαδικτύου",
+                "Οικονομικά της Ψηφιακής Τεχνολογίας",
+                "Προηγμένα Θέματα Λειτουργικών Συστημάτων",
+                "Κατανεμημένα Συστήματα",
+                "Τεχνητή Νοημοσύνη",
+                "Ασφάλεια Συστημάτων",
             ],
         },
+
         contact: {
             title: "Επικοινωνία",
-            text: "Αν θέλεις να μιλήσουμε για ένα project, μια ιδέα ή οτιδήποτε σχετίζεται με την τεχνολογία και την ασφάλεια, στείλε μου μήνυμα.",
-            email: "Στείλε email",
+            text:
+                "Είμαι ανοιχτός σε επαγγελματικές ευκαιρίες, συνεργασίες και τεχνικές συζητήσεις γύρω από την ανάπτυξη backend εφαρμογών, τα δίκτυα υπολογιστών και την κυβερνοασφάλεια. Μπορείς να επικοινωνήσεις μαζί μου.",
+            email: "Επικοινωνία μέσω Email",
         },
-        footer: "Φτιαγμένο με React & Vite",
+
+        footer: "Σχεδιάστηκε και αναπτύχθηκε με React και Vite",
     },
 };
