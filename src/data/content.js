@@ -172,7 +172,7 @@ export const content = {
                 },
                 {
                     name: "German",
-                    level: "B1/B2/B3",
+                    level: "B1/B2/C1",
                 },
             ],
         },
@@ -313,7 +313,7 @@ export const content = {
                 },
                 {
                     name: "Γερμανικά",
-                    level: "B1/B2",
+                    level: "B1/B2/C1",
                 },
             ],
         },
