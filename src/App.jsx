@@ -1,15 +1,16 @@
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { content } from "./data/content";
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import Projects from "./components/Projects";
-import About from "./components/About";
-import Education from "./components/Education";
-import Contact from "./components/Contact";
-import BackToTop from "./components/BackToTop";
+import Home from "./components/Home";
+import TermPage from "./components/TermPage";
+
+const parseRoute = () => {
+    const m = window.location.hash.match(/^#\/tech\/([a-z0-9-]+)\/?$/);
+    return m ? m[1] : null;
+};
 
 export default function App() {
     const progressRef = useRef(null);
+    const [termSlug, setTermSlug] = useState(parseRoute);
 
     const [lang, setLang] = useState(() => {
         try {
@@ -26,6 +27,12 @@ export default function App() {
             return "dark";
         }
     });
+
+    useEffect(() => {
+        const onHash = () => setTermSlug(parseRoute());
+        window.addEventListener("hashchange", onHash);
+        return () => window.removeEventListener("hashchange", onHash);
+    }, []);
 
     useEffect(() => {
         document.documentElement.lang = lang;
@@ -68,46 +75,31 @@ export default function App() {
         update();
         window.addEventListener("scroll", onScroll, { passive: true });
         return () => window.removeEventListener("scroll", onScroll);
-    }, []);
+    }, [termSlug]);
 
-    // Reveal on scroll
-    useLayoutEffect(() => {
-        const items = document.querySelectorAll(".section, .card, .hero-photo");
-        items.forEach((el) => el.classList.add("reveal"));
-
-        const observer = new IntersectionObserver(
-            (entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add("visible");
-                        observer.unobserve(entry.target);
-                    }
-                });
-            },
-            { threshold: 0.12 }
-        );
-
-        items.forEach((el) => observer.observe(el));
-        return () => observer.disconnect();
-    }, []);
-
-    const t = content[lang];
     const toggleLang = () => setLang(lang === "en" ? "el" : "en");
     const toggleTheme = () => setTheme(theme === "dark" ? "light" : "dark");
 
     return (
         <>
             <div className="progress" ref={progressRef} />
-            <Navbar t={t} lang={lang} onToggle={toggleLang} theme={theme} onToggleTheme={toggleTheme} />
-            <main>
-                <Hero t={t} />
-                <Projects t={t} />
-                <About t={t} />
-                <Education t={t} />
-                <Contact t={t} />
-            </main>
-            <footer className="footer">{t.footer}</footer>
-            <BackToTop label={lang === "en" ? "Back to top" : "Επιστροφή πάνω"} />
+            {termSlug ? (
+                <TermPage
+                    slug={termSlug}
+                    lang={lang}
+                    onToggleLang={toggleLang}
+                    theme={theme}
+                    onToggleTheme={toggleTheme}
+                />
+            ) : (
+                <Home
+                    t={content[lang]}
+                    lang={lang}
+                    onToggleLang={toggleLang}
+                    theme={theme}
+                    onToggleTheme={toggleTheme}
+                />
+            )}
         </>
     );
 }

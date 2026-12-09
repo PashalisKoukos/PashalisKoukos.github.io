@@ -115,27 +115,51 @@ export const content = {
             title: "Selected Projects",
             code: "View Source Code",
             more: "Explore more on GitHub →",
+            highlightsTitle: "Key features",
+            zoom: "Click to enlarge",
 
             items: [
                 {
                     id: "airtraffic",
                     title: "AirTrafficSim: Secure Air Traffic Simulation",
                     description:
-                        "A Python-based air traffic simulation system built around UDP communication between simulated aircraft and a central server. It implements HMAC-SHA-256 message authentication, packet sequence validation, and checks for malformed or outdated messages. The system also includes aircraft conflict detection, SQLite data storage, and a Flask dashboard for monitoring activity.",
+                        "A Python-based air traffic simulation where simulated aircraft communicate with a central server over UDP.",
+                    imageAlt: "Diagram of the AirTrafficSim architecture",
+                    highlights: [
+                        "UDP communication between simulated aircraft and a central server",
+                        "HMAC-SHA-256 message authentication",
+                        "Packet sequence validation, with checks for malformed or outdated messages",
+                        "Aircraft conflict detection",
+                        "SQLite data storage and a Flask dashboard for monitoring activity",
+                    ],
                 },
 
                 {
                     id: "bidit",
                     title: "BidIT: Client-Server Auction Platform",
                     description:
-                        "A Python-based auction application built using a custom TCP application protocol and socket programming. It features a multithreaded server, synchronized auction state, and a command-line client. A Flask web application provides an additional interface by communicating with the backend through TCP socket connections.",
+                        "A Python-based auction application built on a custom TCP application protocol and socket programming.",
+                    imageAlt: "Diagram of the BidIT client-server architecture",
+                    highlights: [
+                        "Custom TCP application protocol over sockets",
+                        "Multithreaded server with synchronized auction state",
+                        "Command-line client",
+                        "Flask web interface that talks to the backend through TCP socket connections",
+                    ],
                 },
 
                 {
                     id: "foodie",
                     title: "Foodie: Street Food Ordering Platform",
                     description:
-                        "A web-based food ordering and delivery application developed with Java and Spring Boot. It uses REST APIs for communication between application components and PostgreSQL for data persistence. The project also incorporates Docker-based configuration and demonstrates practical experience in backend development and database integration.",
+                        "A web-based food ordering and delivery application developed with Java and Spring Boot.",
+                    imageAlt: "Diagram of the Foodie application architecture",
+                    highlights: [
+                        "Backend built with Java and Spring Boot",
+                        "REST APIs for communication between application components",
+                        "PostgreSQL for data persistence",
+                        "Docker-based configuration",
+                    ],
                 },
             ],
         },
@@ -256,31 +280,54 @@ export const content = {
             title: "Επιλεγμένα Projects",
             code: "Προβολή Κώδικα",
             more: "Περισσότερα στο GitHub →",
+            highlightsTitle: "Βασικά χαρακτηριστικά",
+            zoom: "Κλικ για μεγέθυνση",
 
             items: [
                 {
                     id: "airtraffic",
                     title: "AirTrafficSim: Ασφαλές Σύστημα Προσομοίωσης Εναέριας Κυκλοφορίας",
                     description:
-                        "Σύστημα προσομοίωσης εναέριας κυκλοφορίας, αναπτυγμένο σε Python, με επικοινωνία UDP μεταξύ προσομοιωμένων αεροσκαφών και κεντρικού server. Περιλαμβάνει αυθεντικοποίηση μηνυμάτων μέσω HMAC-SHA-256, έλεγχο ακολουθίας πακέτων και επαλήθευση μηνυμάτων για τον εντοπισμό μη έγκυρων ή παρωχημένων δεδομένων. Επιπλέον, υλοποιεί εντοπισμό πιθανών συγκρούσεων, αποθήκευση δεδομένων σε SQLite και dashboard παρακολούθησης μέσω Flask.",
+                        "Σύστημα προσομοίωσης εναέριας κυκλοφορίας σε Python, όπου προσομοιωμένα αεροσκάφη επικοινωνούν με κεντρικό server μέσω UDP.",
+                    imageAlt: "Διάγραμμα αρχιτεκτονικής του AirTrafficSim",
+                    highlights: [
+                        "Επικοινωνία UDP μεταξύ προσομοιωμένων αεροσκαφών και κεντρικού server",
+                        "Αυθεντικοποίηση μηνυμάτων με HMAC-SHA-256",
+                        "Έλεγχος ακολουθίας πακέτων και εντοπισμός μη έγκυρων ή παρωχημένων μηνυμάτων",
+                        "Εντοπισμός πιθανών συγκρούσεων αεροσκαφών",
+                        "Αποθήκευση δεδομένων σε SQLite και dashboard παρακολούθησης μέσω Flask",
+                    ],
                 },
 
                 {
                     id: "bidit",
                     title: "BidIT: Πλατφόρμα Δημοπρασιών Client-Server",
                     description:
-                        "Εφαρμογή δημοπρασιών αναπτυγμένη σε Python, με αρχιτεκτονική client-server και custom πρωτόκολλο επικοινωνίας μέσω TCP sockets. Περιλαμβάνει multithreaded server, συγχρονισμό της κατάστασης των δημοπρασιών και client γραμμής εντολών. Παράλληλα, παρέχει web περιβάλλον μέσω Flask, το οποίο επικοινωνεί με το backend μέσω TCP socket συνδέσεων.",
+                        "Εφαρμογή δημοπρασιών σε Python, βασισμένη σε custom πρωτόκολλο εφαρμογής πάνω από TCP και προγραμματισμό sockets.",
+                    imageAlt: "Διάγραμμα αρχιτεκτονικής client-server του BidIT",
+                    highlights: [
+                        "Custom πρωτόκολλο εφαρμογής μέσω TCP sockets",
+                        "Multithreaded server με συγχρονισμένη κατάσταση δημοπρασιών",
+                        "Client γραμμής εντολών",
+                        "Web περιβάλλον Flask που επικοινωνεί με το backend μέσω TCP socket συνδέσεων",
+                    ],
                 },
 
                 {
                     id: "foodie",
                     title: "Foodie: Πλατφόρμα Παραγγελιών Street Food",
                     description:
-                        "Web εφαρμογή παραγγελιών και διανομής φαγητού, αναπτυγμένη με Java και Spring Boot. Χρησιμοποιεί REST APIs για την επικοινωνία μεταξύ των επιμέρους λειτουργιών και PostgreSQL για την αποθήκευση δεδομένων. Το project περιλαμβάνει επίσης ρυθμίσεις Docker και αναδεικνύει πρακτική ενασχόληση με το backend development και τη διασύνδεση βάσεων δεδομένων.",
+                        "Web εφαρμογή παραγγελιών και διανομής φαγητού, αναπτυγμένη με Java και Spring Boot.",
+                    imageAlt: "Διάγραμμα αρχιτεκτονικής της εφαρμογής Foodie",
+                    highlights: [
+                        "Backend σε Java και Spring Boot",
+                        "REST APIs για την επικοινωνία μεταξύ των επιμέρους λειτουργιών",
+                        "PostgreSQL για την αποθήκευση δεδομένων",
+                        "Ρυθμίσεις Docker",
+                    ],
                 },
             ],
         },
-
         about: {
             title: "Σχετικά με Εμένα",
 
