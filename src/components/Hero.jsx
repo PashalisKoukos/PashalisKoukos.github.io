@@ -2,6 +2,8 @@ import { profile } from "../data/content";
 import photo from "../assets/profile.png";
 import Typing from "./Typing";
 
+const cvUrl = `${import.meta.env.BASE_URL}Paschalis-Koukos-CV.pdf`;
+
 export default function Hero({ t }) {
     return (
         <section id="home" className="hero">
@@ -16,6 +18,7 @@ export default function Hero({ t }) {
                 <p className="tagline">{t.hero.tagline}</p>
                 <div className="actions">
                     <a className="btn primary" href="#projects">{t.hero.cta}</a>
+                    <a className="btn" href={cvUrl} target="_blank" rel="noreferrer">{t.hero.cv}</a>
                     <a className="btn" href={profile.github} target="_blank" rel="noreferrer">GitHub</a>
                     <a className="btn" href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
                 </div>

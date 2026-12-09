@@ -1,16 +1,77 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    try {
+      if (localStorage.getItem("theme") === "light") {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    } catch (e) {}
+  </script>
+
+  <title>Paschalis Koukos | Informatics &amp; Telematics Student</title>
+  <meta
+          name="description"
+          content="Portfolio of Paschalis Koukos, third-year Informatics and Telematics student at Harokopio University of Athens. Backend, networked systems and cybersecurity projects."
+  />
+  <meta name="author" content="Paschalis Koukos" />
+  <meta name="theme-color" content="#0b0f19" />
+  <link rel="canonical" href="https://pashaliskoukos.github.io/" />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Open Graph (LinkedIn, Facebook, Viber, Slack...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pashaliskoukos.github.io/" />
+  <meta property="og:title" content="Paschalis Koukos | Informatics & Telematics Student" />
+  <meta
+          property="og:description"
+          content="Backend, networked systems and cybersecurity projects by a third-year student at Harokopio University of Athens."
+  />
+  <meta property="og:image" content="https://pashaliskoukos.github.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Paschalis Koukos | Informatics & Telematics Student" />
+  <meta
+          name="twitter:description"
+          content="Backend, networked systems and cybersecurity projects by a third-year student at Harokopio University of Athens."
+  />
+  <meta name="twitter:image" content="https://pashaliskoukos.github.io/og-image.png" />
+
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Paschalis Koukos",
+      "url": "https://pashaliskoukos.github.io/",
+      "image": "https://pashaliskoukos.github.io/og-image.png",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Harokopio University of Athens"
+      },
+      "sameAs": [
+        "https://github.com/PashalisKoukos",
+        "https://www.linkedin.com/in/paschalis-koukos-in/"
+      ]
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+          rel="stylesheet"
+  />
+</head>
+<body>
+<div id="root"></div>
+<noscript>Please enable JavaScript to view this portfolio.</noscript>
+<script type="module" src="/src/main.jsx"></script>
+</body>
 </html>

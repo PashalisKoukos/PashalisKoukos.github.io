@@ -1,7 +1,25 @@
+import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { skillGroups } from "../data/content";
+import proficiency from "../assets/certs/proficiency.jpg";
+import goethe from "../assets/certs/goethe-c1.jpg";
+
+const certificates = [
+    { id: "english", img: proficiency, title: "Certificate of Proficiency", lang: "English" },
+    { id: "german", img: goethe, title: "Goethe-Zertifikat C1", lang: "Deutsch" },
+];
 
 export default function About({ t }) {
     const a = t.about;
+    const [open, setOpen] = useState(null);
+
+    useEffect(() => {
+        if (!open) return;
+        const onKey = (e) => e.key === "Escape" && setOpen(null);
+        window.addEventListener("keydown", onKey);
+        return () => window.removeEventListener("keydown", onKey);
+    }, [open]);
+
     return (
         <section id="about" className="section">
             <h2 className="section-title">{a.title}</h2>
@@ -27,6 +45,30 @@ export default function About({ t }) {
                     <li key={l.name}><strong>{l.name}</strong> <span>{l.level}</span></li>
                 ))}
             </ul>
+
+            <div className="certs">
+                {certificates.map((c) => (
+                    <button
+                        type="button"
+                        className="cert"
+                        key={c.id}
+                        onClick={() => setOpen(c)}
+                        aria-label={`${c.title} (${c.lang})`}
+                    >
+                        <img src={c.img} alt={c.title} loading="lazy" />
+                        <span className="cert-title">{c.title}</span>
+                        <small>{c.lang}</small>
+                    </button>
+                ))}
+            </div>
+
+            {open &&
+                createPortal(
+                    <div className="lightbox" onClick={() => setOpen(null)} role="dialog" aria-modal="true">
+                        <img src={open.img} alt={open.title} />
+                    </div>,
+                    document.body
+                )}
         </section>
     );
 }
