@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { skillGroups } from "../data/content";
-import proficiency from "../assets/certs/proficiency.jpg";
-import goethe from "../assets/certs/goethe-c1.jpg";
+import Tag from "./Tag";
+import englishCert from "../assets/certs/goethe-c1.jpg"; // the files are named the other way around
+import germanCert from "../assets/certs/proficiency.jpg";
 
 const certificates = [
-    { id: "english", img: proficiency, title: "Certificate of Proficiency", lang: "English" },
-    { id: "german", img: goethe, title: "Goethe-Zertifikat C1", lang: "Deutsch" },
+    { id: "english", img: englishCert, title: "Certificate of Proficiency", lang: "English" },
+    { id: "german", img: germanCert, title: "Goethe-Zertifikat C1", lang: "Deutsch" },
 ];
 
 export default function About({ t }) {
@@ -33,7 +34,7 @@ export default function About({ t }) {
                     <div key={key}>
                         <h4>{a.groups[key]}</h4>
                         <ul className="tags">
-                            {list.map((s) => <li key={s}>{s}</li>)}
+                            {list.map((s) => <Tag key={s} name={s} />)}
                         </ul>
                     </div>
                 ))}
